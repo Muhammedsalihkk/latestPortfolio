@@ -5,23 +5,14 @@ import { ExternalLink } from "lucide-react";
 const EducationAndCertification = () => {
   const education = [
     {
-      degree: "Advanced Diploma in Cyber Defense",
-      institution: "RedTeam Hacker Academy",
-      period: "2023 – 2024",
+      degree: "Bachelor of Computer Applications (BCA)",
+      institution: "University of Calicut",
+      period: "2021 – 2024",
       details: [
-        "Specialized in Ethical Hacking, Digital Forensics, and Network Security",
-        "Hands-on training in penetration testing, malware analysis, and incident response"
+        "Focused on software development, web technologies, and database management systems"
       ]
     },
-    {
-      degree: "Junior Software Development",
-      institution: "Government Vocational Higher Secondary School, Vengara",
-      period: "2021 – 2023",
-      details: [
-        "Focused on frontend web development fundamentals using HTML, CSS, and JS",
-        "Developed understanding of responsive design principles and UI building"
-      ]
-    }
+
   ];
 
   const certifications = [
@@ -34,8 +25,8 @@ const EducationAndCertification = () => {
   return (
     <section id="education" className="py-20 px-4 bg-transparent text-white">
       <div className="container mx-auto max-w-6xl">
-        <h2 className="text-4xl md:text-6xl font-bold mb-12 text-white font-playfair" data-aos="fade-up">Education & Certifications</h2>
-        <div className="grid md:grid-cols-2 gap-8 mb-12">
+        <h2 className="text-4xl md:text-6xl font-bold mb-12 text-white font-playfair flex justify-center" data-aos="fade-up">Education </h2>
+        <div className="flex justify-center">
           {education.map((edu, index) => (
             <Card key={index} className="p-6 bg-card hover:shadow-lg transition-shadow" data-aos="fade-up" data-aos-delay={index * 100}>
               <h3 className="text-xl font-bold text-accent mb-2 font-playfair">{edu.degree}</h3>
@@ -52,17 +43,7 @@ const EducationAndCertification = () => {
             </Card>
           ))}
         </div>
-        <Card className="p-8 bg-card" data-aos="fade-up" data-aos-delay="300">
-          <h3 className="text-2xl font-bold text-accent mb-6 font-playfair">Certifications</h3>
-          <div className="grid md:grid-cols-2 gap-4">
-            {certifications.map((cert, index) => (
-              <div key={index} className="flex items-center gap-2">
-                <ExternalLink className="w-5 h-5 text-primary" />
-                <span>{cert}</span>
-              </div>
-            ))}
-          </div>
-        </Card>
+
       </div>
     </section>
   );

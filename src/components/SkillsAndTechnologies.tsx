@@ -38,6 +38,8 @@ const SkillsAndTechnologies = () => {
       "PostgreSQL",
       "REST APIs",
       "Axios",
+      "Redis",
+      "Python"
     ],
     tools: [
       "GitHub",
@@ -87,7 +89,7 @@ const SkillsAndTechnologies = () => {
   ];
 
   const cardBaseClass =
-    "p-6 bg-card hover:shadow-lg transition-all duration-250 relative overflow-hidden cursor-pointer";
+    "p-6 bg-card hover:shadow-lg  duration-250 relative overflow-hidden";
 
   const makeJoined = (arr: string[]) => arr.join(" ");
 
@@ -95,7 +97,7 @@ const SkillsAndTechnologies = () => {
     <section id="skills" className="py-20 px-4 bg-transparent text-white">
       <div className="container mx-auto max-w-6xl">
         <h2
-          className="text-4xl md:text-6xl font-bold mb-12 text-white font-playfair"
+          className="text-4xl md:text-6xl font-bold mb-12 text-white font-playfair flex justify-center"
           data-aos="fade-up"
         >
           Skills & Technologies
@@ -108,36 +110,11 @@ const SkillsAndTechnologies = () => {
             className={cardBaseClass}
             data-aos="fade-up"
             data-aos-delay="100"
-            onMouseEnter={() => setActiveCard(0)}
-            onMouseLeave={() => setActiveCard(null)}
-            onTouchStart={() => setActiveCard(0)}
-            onTouchEnd={() => setActiveCard(null)}
-            onTouchCancel={() => setActiveCard(null)}
+      
           >
             <h3 className="text-2xl font-bold mb-6 text-accent font-playfair">
               Frontend
             </h3>
-            {activeCard === 0 ? (
-              <div className="absolute inset-0 flex items-start justify-center p-6 z-10">
-                <FallingText
-                  text={makeJoined(skills.frontend)}
-                  highlightWords={[
-                    "React",
-                    "Next.js",
-                    "TypeScript",
-                    "Tailwind",
-                    "Redux",
-                  ]}
-                  highlightClass="text-accent font-bold"
-                  trigger="auto"
-                  backgroundColor="transparent"
-                  wireframes={false}
-                  gravity={0.8}
-                  fontSize="1rem"
-                  mouseConstraintStiffness={0.9}
-                />
-              </div>
-            ) : (
               <div className="flex flex-wrap gap-2 mt-2">
                 {skills.frontend.map((skill) => (
                   <Badge key={skill} variant="secondary" className="mb-2">
@@ -145,7 +122,7 @@ const SkillsAndTechnologies = () => {
                   </Badge>
                 ))}
               </div>
-            )}
+            
           </Card>
 
           {/* BACKEND */}
@@ -153,11 +130,7 @@ const SkillsAndTechnologies = () => {
             className={cardBaseClass}
             data-aos="fade-up"
             data-aos-delay="200"
-            onMouseEnter={() => setActiveCard(1)}
-            onMouseLeave={() => setActiveCard(null)}
-            onTouchStart={() => setActiveCard(1)}
-            onTouchEnd={() => setActiveCard(null)}
-            onTouchCancel={() => setActiveCard(null)}
+      
           >
             <h3 className="text-2xl font-bold mb-6 text-accent font-playfair">
               Backend
@@ -197,11 +170,7 @@ const SkillsAndTechnologies = () => {
             className={cardBaseClass}
             data-aos="fade-up"
             data-aos-delay="300"
-            onMouseEnter={() => setActiveCard(2)}
-            onMouseLeave={() => setActiveCard(null)}
-            onTouchStart={() => setActiveCard(2)}
-            onTouchEnd={() => setActiveCard(null)}
-            onTouchCancel={() => setActiveCard(null)}
+       
           >
             <h3 className="text-2xl font-bold mb-6 text-accent font-playfair">
               Tools & Others

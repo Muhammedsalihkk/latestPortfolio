@@ -13,6 +13,7 @@ import FeaturedProjects from "@/components/FeaturedProjects";
 import EducationAndCertification from "@/components/EducationAndCertification";
 import LetsConnect from "@/components/LetsConnect";
 import Footer from "@/components/Footer";
+import Particles from "../../components/Squares";
 
 const Index = () => {
   useEffect(() => {
@@ -41,13 +42,16 @@ const Index = () => {
     <div className="min-h-screen font-poppins relative bg-black">
       {/* Background Squares */}
       <div className="fixed inset-0 z-0">
-        <Squares 
-          speed={0.5}
-          squareSize={20}
-          direction="diagonal"
-          borderColor="#420000" /* grey-300 */
-          hoverFillColor="#374151" /* grey-700 for better contrast */
-        />
+       <Particles
+    particleColors={['#ffffff', '#ffffff']}
+    particleCount={200}
+    particleSpread={10}
+    speed={0.1}
+    particleBaseSize={100}
+    moveParticlesOnHover={true}
+    alphaParticles={false}
+    disableRotation={false}
+  />
       </div>
       
       {/* Content with higher z-index */}

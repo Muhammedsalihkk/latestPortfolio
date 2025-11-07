@@ -13,27 +13,27 @@ const LetsConnect = () => {
           <Card className="p-6 bg-primary-foreground hover:shadow-lg transition-shadow" data-aos="fade-up" data-aos-delay="200">
             <Mail className="w-8 h-8 text-primary mx-auto mb-3" />
             <p className="font-semibold mb-1">Email</p>
-            <a href="mailto:vvajidz56@gmail.com" className="text-accent hover:underline">
-              vvajidz56@gmail.com
+            <a href="mailto:muhammedsalihvk8@gmail.com" className="text-accent hover:underline">
+              muhammedsalihvk8@gmail.com
             </a>
           </Card>
           <Card className="p-6 bg-primary-foreground hover:shadow-lg transition-shadow" data-aos="fade-up" data-aos-delay="300">
             <Phone className="w-8 h-8 text-primary mx-auto mb-3" />
             <p className="font-semibold mb-1">Phone</p>
-            <a href="tel:+917025800254" className="text-accent hover:underline">
-              +91 70258 00254
+            <a href="tel:+917034795585" className="text-accent hover:underline">
+              +91 7034795585
             </a>
           </Card>
           <Card className="p-6 bg-primary-foreground hover:shadow-lg transition-shadow" data-aos="fade-up" data-aos-delay="400">
             <MapPin className="w-8 h-8 text-primary mx-auto mb-3" />
             <p className="font-semibold mb-1">Location</p>
-            <p className="text-muted-foreground">Kerala, Malappuram</p>
+            <p className="text-muted-foreground">Kerala, Calicut</p>
           </Card>
           <Card className="p-6 bg-primary-foreground hover:shadow-lg transition-shadow" data-aos="fade-up" data-aos-delay="500">
             <Linkedin className="w-8 h-8 text-primary mx-auto mb-3" />
             <p className="font-semibold mb-1">LinkedIn</p>
             <a 
-              href="https://linkedin.com/in/abdul-vajid-2a225a312" 
+              href="https://www.linkedin.com/in/muhammed-salih-vk8/" 
               target="_blank" 
               rel="noopener noreferrer"
               className="text-accent hover:underline"
@@ -43,7 +43,7 @@ const LetsConnect = () => {
           </Card>
         </div>
         <div className="mt-12" data-aos="fade-up" data-aos-delay="600">
-          <p className="text-primary-foreground/80 mb-4 font-light">Languages: English | Malayalam | Hindi</p>
+          <p className="text-primary-foreground/80 mb-4 font-light">Languages: English | Malayalam</p>
         </div>
       </div>
     </section>

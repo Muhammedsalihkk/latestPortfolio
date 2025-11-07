@@ -7,37 +7,24 @@ import { Badge } from "@/ui/badge";
 const FeaturedProjects = () => {
   const projects = [
     {
-      name: "RENTWISE",
-      subtitle: "Luxury Home Renting Platform",
-      sr: "https://rentwise-gilt.vercel.app/",
-      image: "https://i.pinimg.com/736x/6b/5b/a8/6b5ba8f6a459d49c4c44a9816271a60e.jpg", // optional: replace with your actual preview
-      tech: ["Next.js", "TypeScript", "Tailwind CSS", "Zustand", "Node.js", "Express.js", "MongoDB"],
-      desc: "A full-stack luxury property rental platform with filtering, maps, and smooth UI.",
+      name: "WorkEasy",
+      subtitle: "SaaS-Based Company and Employee Management Platform",
+      link: "https://github.com/Muhammedsalihkk/Workeasy",
+      image: "https://sutracms-production.s3.ap-south-1.amazonaws.com/6818a3384c718978a2f4109f/media/sutracms-17540240835919978/large",
+      tech: ["React.js", "TypeScript", "Microservice", "Express.js" , "Docker"],
+      desc: "",
     },
     {
-      name: "LOCAFY",
-      subtitle: "Trusted Home Service Platform (Ongoing)",
-      link: "https://locafyy.netlify.app/",
-      image: "https://i.pinimg.com/736x/e2/12/54/e212542390df219a376927321857a00c.jpg",
-      tech: ["React.js", "TypeScript", "Node.js", "Express.js", "PostgreSQL", "Cloudinary", "Docker"],
-      desc: "Home service booking platform with microservice-based backend and OAuth auth.",
-    },
-    {
-      name: "AJFAN PIZZA",
-      subtitle: "Modern Food Delivery Platform",
-      link: "https://ajfan-pizza.vercel.app",
-      image: "https://i.pinimg.com/736x/10/db/f4/10dbf4b93b01cfc0860e60996e8025d5.jpg",
-      tech: ["Next.js", "Tailwind CSS", "Firebase", "Framer Motion"],
-      desc: "Interactive pizza ordering app with real-time order updates and sleek UI.",
-    },
-    {
-      name: "DENTA",
-      subtitle: "Dental Clinic Appointment System",
-      link: "https://denta-ecru.vercel.app/",
-      image: "https://i.pinimg.com/736x/94/94/b1/9494b1709d50822dc1cd2d97c0fd21f6.jpg",
-      tech: ["Next.js", "TypeScript", "Tailwind CSS", "MongoDB", "Express.js"],
-      desc: "Elegant dental appointment booking platform with doctor scheduling and forms.",
-    },
+      name: "Kodlar CRM",
+      subtitle: "SaaS-Based Customer Relationship Management Platform",
+      link: "https://crm.kodlar.in",
+      image: "https://d3a7ykdi65m4cy.cloudfront.net/en/s3fs-public/inline-images/MS-Dynamics-365-Interface-01.png",
+      tech: ["React.js", "TypeScript", "Tailwind CSS", "Redux Toolkit (RTK)", "Node.js", "Express.js", "MongoDB"],
+      desc: ""
+    }
+
+
+
   ];
 
   return (
@@ -50,10 +37,10 @@ const FeaturedProjects = () => {
           Featured Projects
         </h2>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-12 place-items-center">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-0 ">
           {projects.map((project, i) => (
             <CardContainer key={i} className="inter-var">
-              <CardBody className="bg-gray-50 dark:bg-zinc-900 relative group/card border dark:border-white/[0.1] border-black/[0.1] w-[20rem] sm:w-[22rem] rounded-2xl p-5 hover:shadow-2xl transition-all duration-300">
+              <CardBody className="bg-gray-50 dark:bg-zinc-900 h-50 relative group/card border dark:border-white/[0.1] border-black/[0.1] w-[20rem] sm:w-[22rem] rounded-2xl p-5 hover:shadow-2xl transition-all duration-300">
                 <CardItem translateZ="50" className="text-2xl font-bold text-neutral-800 dark:text-white">
                   {project.name}
                 </CardItem>
@@ -65,7 +52,7 @@ const FeaturedProjects = () => {
                   {project.subtitle}
                 </CardItem>
 
-                <CardItem translateZ="80" className="w-full mt-4">
+                <CardItem translateZ="80" className="w-full h-50 mt-4">
                   <img
                     src={project.image}
                     alt={`${project.name} preview`}
@@ -74,7 +61,7 @@ const FeaturedProjects = () => {
                 </CardItem>
 
                 <div className="flex flex-wrap gap-2 mt-4">
-                  {project.tech.slice(0, 4).map((tech, idx) => (
+                  {project.tech.slice(0, 5).map((tech, idx) => (
                     <Badge key={idx} variant="outline" className="border-primary text-primary text-[10px] px-2 py-1">
                       {tech}
                     </Badge>
